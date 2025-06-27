@@ -4,3 +4,7 @@ This wiki contains my daily logs related to **mint**
 26 June 2025
 - Worked on setting up the [repository](https://github.com/cchirag/mint) with issue templates, wiki and a basic readme file.
 - Worked on setting up a public [project](https://github.com/users/cchirag/projects/3) related to mint.
+---
+27 June 2025
+- Read a little on pages and page layouts.
+- Documented the learning [here](https://github.com/cchirag/mint/wiki/Pages-and-Page-layouts)
