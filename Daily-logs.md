@@ -8,3 +8,7 @@ This wiki contains my daily logs related to **mint**
 27 June 2025
 - Read a little on pages and page layouts.
 - Documented the learning [here](https://github.com/cchirag/mint/wiki/Pages-and-Page-layouts)
+---
+28 June 2025
+- Could not work due to personal commitments.
+- Logging this super late, on the 29th morning.
