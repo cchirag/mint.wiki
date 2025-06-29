@@ -12,3 +12,7 @@ This wiki contains my daily logs related to **mint**
 28 June 2025
 - Could not work due to personal commitments.
 - Logging this super late, on the 29th morning.
+---
+29 June 2025
+- Finished the page layout and updated the document.
+- Published the document as a blog at [loggg.xyz](https://www.loggg.xyz). Check out the posts section.
