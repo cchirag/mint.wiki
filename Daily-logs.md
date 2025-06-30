@@ -16,3 +16,7 @@ This wiki contains my daily logs related to **mint**
 29 June 2025
 - Finished the page layout and updated the document.
 - Published the document as a blog at [loggg.xyz](https://www.loggg.xyz). Check out the posts section.
+---
+30 June 2025
+- Read about file descriptors and mmap.
+- Was unable to implement anything due to personal commitments.
