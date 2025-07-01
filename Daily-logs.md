@@ -20,3 +20,6 @@ This wiki contains my daily logs related to **mint**
 30 June 2025
 - Read about file descriptors and mmap.
 - Was unable to implement anything due to personal commitments.
+---
+1 July 2025
+- Was unable to work on Mint due to professional commitments.
