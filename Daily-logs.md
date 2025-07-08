@@ -41,3 +41,7 @@ This wiki contains my daily logs related to **mint**
 ---
 7 July 2025
 - Was unable to work on Mint due to professional commitments.
+---
+8 July 2025
+- Worked on the documentation of file descriptors and mmap.
+- Published a [blog](https://www.loggg.xyz/posts/file-descriptors-and-mmap/) for the same
